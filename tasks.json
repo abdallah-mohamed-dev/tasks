@@ -52,10 +52,10 @@
     "description": "حذف حقل رابط الاعلان وحقل رابط الفيديو",
     "images": ["./imgs/8.jpg"],
     "links": []
-  }
+  },
   {
-    "title": "",
-    "description": "",
+    "title": "تغيير اول صفحات يتم عرضها فى الموبايل -- الصفحات الترحيبية",
+    "description": "الصور المراد وضعها مكان الموجوده حاليا فى اللينك التالى",
     "images": [],
     "links": ["https://drive.google.com/drive/folders/1jzS9btssy79Qxzrx8BCsMpmwKOXQ9nt9?usp=drive_link"]
   }

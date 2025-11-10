@@ -18,7 +18,10 @@ async function loadTasks() {
         task.links && task.links.length
           ? `<div class="task-links">
         ${task.links
-          .map((link) => `<a href="${link}" target="_blank">🔗</a>`)
+          .map(
+            (link) =>
+              `<a href="${link}" target="_blank" class="task-link">🔗</a>`
+          )
           .join("")}
         </div>`
           : "";
